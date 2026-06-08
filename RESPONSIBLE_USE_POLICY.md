@@ -103,6 +103,7 @@ The LINGUA PATRIA Open Subset v1.0 is hosted on:
 
 - **HuggingFace Datasets:** [`kurukanpublishing/lingua-patria`](https://huggingface.co/datasets/kurukanpublishing/lingua-patria)
 - **Zenodo:** [doi.org/10.5281/zenodo.20578745](https://doi.org/10.5281/zenodo.20578745)
+- **GitHub:** [github.com/SMA75237/lingua-patria](https://github.com/SMA75237/lingua-patria)
 
 Access is provided via standard dataset download mechanisms. No registration
 is required to download the open subset.
