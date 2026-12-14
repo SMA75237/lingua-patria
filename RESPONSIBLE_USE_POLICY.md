@@ -5,7 +5,7 @@
 **Version:** 1.0
 **Date:** June 2026
 **Issued by:** Kurukan Publishing (Yaoundé, Cameroon) & Transparency Africa (Paris, France)
-**Contact:** editor@cmpublishing.online
+**Contact:** info@transparencyafrica.org
 **Governance co-signatory:** Transparency Africa — [www.transparencyafrica.org](http://www.transparencyafrica.org)
 
 ---
@@ -156,7 +156,7 @@ If any user identifies content within LINGUA PATRIA that they believe is
 inappropriate, harmful, or in violation of applicable law, they are encouraged
 to report it:
 
-**Contact:** contact@kurukanpublishing.com
+**Contact:** info@transparencyafrica.org
 **Subject line:** `[LINGUA PATRIA] Content concern — [brief description]`
 
 Kurukan Publishing commits to:
@@ -199,8 +199,8 @@ Users of LINGUA PATRIA and GOVBENCH AFRICA must not:
 Reports of harassment related to the use of these resources should be directed
 to:
 
-**Contact:** editor@cmpublishing.online
-**Governance co-signatory:** Transparency Africa — contact@transparencyafrica.org
+**Contact:** info@transparencyafrica.org
+**Governance co-signatory:** Transparency Africa — info@transparencyafrica.org
 
 ---
 
@@ -330,7 +330,7 @@ LINGUA PATRIA and GOVBENCH AFRICA are governed jointly by:
 - Registration: Association loi 1901 — Paris, France
 - Responsible for: governance oversight, policy compliance, complaints escalation
 - Website: [www.transparencyafrica.org](http://www.transparencyafrica.org)
-- Contact: contact@transparencyafrica.org
+- Contact: info@transparencyafrica.org
 
 ### 8.2 Decision-making
 
@@ -364,7 +364,7 @@ documentation upon their consent.
 Any person or organization may submit a concern about the use, content, or
 governance of LINGUA PATRIA or GOVBENCH AFRICA by contacting:
 
-**Primary contact:** editor@cmpublishing.online
+**Primary contact:** info@transparencyafrica.org
 **Subject line format:** `[LINGUA PATRIA] [Type of concern] — [brief description]`
 
 Types of concern include:
@@ -468,7 +468,7 @@ ORCID: [0009-0000-5155-5856](https://orcid.org/0009-0000-5155-5856)
 Armand Salouo, President
 Association loi 1901 — Paris, France
 [www.transparencyafrica.org](http://www.transparencyafrica.org)
-contact@transparencyafrica.org
+info@transparencyafrica.org
 
 *Signature: _________________________________ Date: _______________*
 
